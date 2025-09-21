@@ -1,0 +1,8 @@
+{
+  "version": 2,
+  "builds": [
+    { "src": "order.html", "use": "@vercel/static" },
+    { "src": "index.html", "use": "@vercel/static" },
+    { "src": "api/*.js", "use": "@vercel/node" }
+  ]
+}

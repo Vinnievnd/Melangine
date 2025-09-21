@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Order Milk</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="container">
+    <h2>Order Milk</h2>
+
+    <!-- Product Selection -->
+    <label for="product">Select Milk Product</label>
+    <select id="product">
+      <option value="Whole Milk">Whole Milk - Ksh 42 / liter</option>
+      <option value="Skimmed Milk">Skimmed Milk - Ksh 42 / liter</option>
+    </select>
+
+    <!-- Quantity -->
+     <label for="product">Select Milk Quantity</label>
+    <div class="quantity-control" style="display: flex; margin: auto; align-items: center;">
+      <button type="button" onclick="updateQuantity(-1)">-</button>
+      <span id="quantity">1</span>
+      <button type="button" onclick="updateQuantity(1)">+</button>
+    </div>
+
+    <!-- Order Summary -->
+    <div class="summary">
+      <label for="product">Select Milk Quantity</label>
+      <p id="summary"></p>
+      <p>Delivery Fee: Ksh 150</p>
+      <label><h3>Total: <span id="total">$3.00</span></h3></label>
+    </div>
+
+    <!-- Phone Number for STK -->
+    <label for="phone">Phone Number for STK Push</label>
+    <input type="tel" id="phone" placeholder="e.g. 0712345678" required />
+
+    <button onclick="submitOrder()">Confirm and Pay</button>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
